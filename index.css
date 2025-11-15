@@ -1,0 +1,199 @@
+/* resetting */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS';
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+img{
+    position: relative;
+    width: 100%;
+}
+
+body{
+    background-color: #fafafa;
+    line-height: 1.6;
+}
+button{
+    background-color: cadetblue;
+    color: white;
+    border: none;
+}
+p{
+    color: gray;
+    font-size: 18px;
+}
+section{
+    position: relative;
+}
+/* header styling */
+.header{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 100px; */
+    padding: 20px 0;
+    /* background-color: red; */
+}
+.header-image{
+    width: 250px;
+}
+
+/* home styling */
+.home{
+    display: flex;
+}
+.home-text{
+    position: relative;
+    height: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.home-title{
+    font-size: 60px;
+    margin-bottom: 50px;
+}
+.home-text  p{
+    margin-bottom: 20px;
+}
+.home-text button{
+    padding: 15px 35px;
+    font-size: 18px;
+    border-radius: 25px;
+}
+.message{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+}
+.message-container{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.message-container h3{
+    color: cadetblue;
+}
+.message-container p{
+    width: 50%;
+}
+.features{
+    display: flex;
+    padding: 80px;
+    justify-content: center;
+    align-items: center;
+}
+.features-container{
+    position: relative;
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;;
+}
+.feature-card{
+    position: relative;
+    text-align: center;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.feature-image img{
+    border-radius: 15px;
+}
+
+/* sign up section */
+.sign-up{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+}
+.sign-up-container{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.sign-up-container h3{
+    color: cadetblue;
+}
+.sign-up-container h1{
+    font-size: 40px;
+    width: 60%;
+}
+.sign-up-container form{
+    position: relative;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+form input{
+    padding: 10px 15px;
+    font-size: 18px;
+}
+form button{
+    width: 150px;
+    padding: 10px 0;
+    font-size: 18px;
+}
+
+/* footer styling */
+.footer{
+    background-color: rgba(0, 0, 0, 0.214);
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+.links{
+    display: flex;
+    gap: 15px;
+}
+
+@media(max-width:900px){
+   .home-text{
+    display: none;
+   }
+   .message , .features, .sign-up{
+    padding: 50px;
+   }
+   .message-container p{
+    width: 70%;
+   }
+   .feature-card{
+    width: 100%;
+   }
+   .sign-up-container h1{
+    font-size: 30px;
+   }
+   .sign-up-container h1 , form{
+    width: 100%;
+   }
+}
